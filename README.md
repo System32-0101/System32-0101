@@ -137,5 +137,5 @@ Estoy disponible para nuevas colaboraciones, freelancing o integrarme en equipos
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Systemm32&reversal=false&section=footer&textBg=false&fontColor=252525&stroke=000&animation=fadeIn&fontSize=0&strokeWidth=.5&desc=Full%20Stack%20Developer" alt="Systemm32 footer" width="100%" style="max-width:100%;height:auto;display:block;" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Systemm32&reversal=false&section=footer&textBg=false&fontColor=fff&stroke=000&animation=fadeIn&fontSize=0&strokeWidth=.1&desc=Full%20Stack%20Developer" alt="Systemm32 footer" width="100%" style="max-width:100%;height:auto;display:block;" />
 
